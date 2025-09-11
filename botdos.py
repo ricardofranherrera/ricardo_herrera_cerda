@@ -2,7 +2,7 @@ import requests
 import time
 
 # === CONFIGURACIÓN ===
-TOKEN = '7308885337:AAFVZGZnSZq4orsZO4pOvphw-_Taas2RDSw'
+TOKEN = 
 CHAT_ID = 'Alertamaipobot'
 URL = f'https://api.telegram.org/bot{TOKEN}'
 last_update_id = None
